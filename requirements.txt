@@ -1,0 +1,5 @@
+crewai[litellm]>=1.15.0,<2.0.0
+crewai-tools>=1.15.0,<2.0.0
+streamlit>=1.40.0
+python-dotenv>=1.0.0
+fpdf2>=2.7.9
